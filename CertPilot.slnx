@@ -1,0 +1,6 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/CertPilot.Cli/CertPilot.Cli.csproj" />
+    <Project Path="src/CertPilot.Core/CertPilot.Core.csproj" />
+  </Folder>
+</Solution>
