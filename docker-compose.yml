@@ -1,0 +1,15 @@
+services:
+  db:
+    image: postgres:17
+    container_name: certpilot-db
+    environment:
+      POSTGRES_DB: certpilot
+      POSTGRES_USER: certpilot
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD}
+    ports:
+      - "5432:5432"
+    volumes:
+      - certpilot-db-data:/var/lib/postgresql/data
+
+volumes:
+  certpilot-db-data:
