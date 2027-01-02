@@ -26,6 +26,7 @@ public static class RootCaGenerator
             new X509SubjectKeyIdentifierExtension(request.PublicKey, critical: false));
 
 
-        throw new NotImplementedException();
+         DateTimeOffset now = DateTimeOffset.UtcNow;
+        return request.CreateSelfSigned(now, now.AddYears(validYears));
     }
 }
