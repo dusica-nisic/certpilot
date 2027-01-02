@@ -3,6 +3,14 @@ using System.Security.Cryptography;
 using System.Security.Cryptography.X509Certificates;
 using System.Text;
 
+
+if (File.Exists("secrets/root-ca.crt"))
+{
+    Console.WriteLine("Root CA vec postoji (secrets/root-ca.crt). Novi se ne pravi.");
+    Console.WriteLine("Ako zaista zelis novi Root CA, prvo rucno obrisi folder secrets.");
+    return;
+}
+
 var root = RootCaGenerator.Create("CertPilot Root CA", 15);
 
 
